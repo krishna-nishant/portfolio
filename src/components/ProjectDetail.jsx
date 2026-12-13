@@ -144,15 +144,17 @@ const ProjectDetails = () => {
 
               {/* Buttons */}
               <div className="flex flex-wrap gap-4">
-                <a
-                  href={project.Link}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center px-8 py-3 bg-blue-600/20 text-blue-300 rounded-xl hover:bg-blue-600/30 transition-all duration-300 border border-blue-500/20 hover:border-blue-500/40"
-                >
-                  <ExternalLink className="w-5 h-5 mr-2" />
-                  Live Demo
-                </a>
+                {project.Link && (
+                  <a
+                    href={project.Link}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center px-8 py-3 bg-blue-600/20 text-blue-300 rounded-xl hover:bg-blue-600/30 transition-all duration-300 border border-blue-500/20 hover:border-blue-500/40"
+                  >
+                    <ExternalLink className="w-5 h-5 mr-2" />
+                    Live Demo
+                  </a>
+                )}
 
                 <a
                   href={project.Github}
